@@ -120,6 +120,7 @@ big: {
 
       nix.enable = true;
       markdown.enable = true;
+      markdown.extensions.render-markdown-nvim.enable = true;
 
       bash.enable = big;
       ts.enable = big;
